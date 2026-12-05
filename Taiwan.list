@@ -7,13 +7,7 @@ DOMAIN-SUFFIX,mil.tw
 DOMAIN-SUFFIX,taipei                 # 台北市政府专属顶级域名（gov.taipei、data.taipei、service.taipei 等全部覆盖）
 
 # ==================== 金融监管与证券机构 ====================
-DOMAIN-SUFFIX,fsc.gov.tw             # 金管會
-DOMAIN-SUFFIX,banking.gov.tw         # 銀行局
-DOMAIN-SUFFIX,sfb.gov.tw             # 證券期貨局
-DOMAIN-SUFFIX,ib.gov.tw              # 保險局
-DOMAIN-SUFFIX,feb.gov.tw             # 檢查局
-DOMAIN-SUFFIX,cbc.gov.tw             # 中央銀行
-DOMAIN-SUFFIX,cdic.gov.tw            # 中央存款保險公司
+# 注：金管會、銀行局、證期局、保險局、檢查局、央行、中央存保、中華郵政等 *.gov.tw 站點已由上方 gov.tw 涵蓋
 DOMAIN-SUFFIX,twse.com.tw            # 台灣證券交易所
 DOMAIN-SUFFIX,tpex.org.tw            # 櫃買中心
 DOMAIN-SUFFIX,tdcc.com.tw            # 集保結算所
@@ -35,14 +29,20 @@ DOMAIN-SUFFIX,chb.com.tw             # 彰化銀行
 DOMAIN-SUFFIX,megabank.com.tw        # 兆豐銀行
 DOMAIN-SUFFIX,tbb.com.tw             # 台灣中小企業銀行
 
-# ----- 主要民營銀行 -----
+# ----- 主要民營銀行与數位銀行 -----
 DOMAIN-SUFFIX,ctbcbank.com           # 中國信託
+DOMAIN-SUFFIX,ctbcbank.com.tw
 DOMAIN-SUFFIX,cathaybk.com.tw        # 國泰世華
-DOMAIN-SUFFIX,esunbank.com.tw        # 玉山銀行
-DOMAIN-SUFFIX,taishinbank.com.tw     # 台新銀行
+DOMAIN-SUFFIX,esunbank.com           # 玉山銀行
+DOMAIN-SUFFIX,esunbank.com.tw
+DOMAIN-SUFFIX,taishinbank.com        # 台新銀行 / Richart
+DOMAIN-SUFFIX,taishinbank.com.tw
+DOMAIN-SUFFIX,richart.tw
 DOMAIN-SUFFIX,fubon.com              # 富邦金控 / 台北富邦
+DOMAIN-SUFFIX,fubon.com.tw
 DOMAIN-SUFFIX,taipeifubon.com.tw
 DOMAIN-SUFFIX,sinopac.com            # 永豐銀行
+DOMAIN-SUFFIX,sinopac.com.tw
 DOMAIN-SUFFIX,scsb.com.tw            # 上海商業儲蓄銀行
 DOMAIN-SUFFIX,yuantabank.com.tw      # 元大銀行
 DOMAIN-SUFFIX,ubot.com.tw            # 聯邦銀行
@@ -62,6 +62,10 @@ DOMAIN-SUFFIX,o-bank.com             # 王道銀行
 DOMAIN-SUFFIX,nextbank.com.tw        # 將來銀行
 DOMAIN-SUFFIX,linebank.com.tw        # LINE Bank
 DOMAIN-SUFFIX,rakuten-bank.com.tw    # 樂天銀行
+DOMAIN-SUFFIX,dbs.com.tw             # 星展銀行（台灣）
+DOMAIN-SUFFIX,hsbc.com.tw            # 滙豐銀行（台灣）
+DOMAIN-SUFFIX,standardchartered.com.tw # 渣打銀行（台灣）
+DOMAIN-SUFFIX,citibank.com.tw        # 花旗銀行（台灣）
 
 # ----- 金控集團 -----
 DOMAIN-SUFFIX,cathayholdings.com
@@ -75,7 +79,23 @@ DOMAIN-SUFFIX,hnfhc.com.tw
 DOMAIN-SUFFIX,tcfhc.com.tw
 DOMAIN-SUFFIX,skfh.com.tw
 
+# ----- 證券與保險 -----
+DOMAIN-SUFFIX,yuanta.com.tw          # 元大證券 / 元大集團
+DOMAIN-SUFFIX,cathaysec.com.tw       # 國泰證券
+DOMAIN-SUFFIX,cathaylife.com.tw      # 國泰人壽
+DOMAIN-SUFFIX,kgi.com.tw             # 凱基證券
+DOMAIN-SUFFIX,capital.com.tw         # 群益金鼎證券
+DOMAIN-SUFFIX,masterlink.com.tw      # 元富證券
+DOMAIN-SUFFIX,pscnet.com.tw          # 統一綜合證券
+
+# ----- 電子支付與認證中心 -----
+DOMAIN-SUFFIX,jkopay.com             # 街口支付
+DOMAIN-SUFFIX,easycard.com.tw        # 悠遊卡 / 悠遊付
+DOMAIN-SUFFIX,icash.com.tw           # 愛金卡 / icash Pay
+DOMAIN-SUFFIX,ipass.com.tw           # 一卡通 / iPASS MONEY
+DOMAIN-SUFFIX,twmp.com.tw            # 台灣行動支付
+DOMAIN-SUFFIX,twca.com.tw            # 台灣網路認證
+
 # ----- 其他重要金融機構 -----
 DOMAIN-SUFFIX,eximbank.com.tw        # 輸出入銀行
 DOMAIN-SUFFIX,abank.com.tw           # 農業金庫
-DOMAIN-SUFFIX,post.gov.tw            # 中華郵政（郵政儲金）
